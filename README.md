@@ -50,4 +50,4 @@ Dans le dossier [`skills/`](skills/). Chaque skill a son guide d'installation et
 - Données fictives uniquement dans les exemples. Ne mets jamais de documents clients dans un outil sans vérifier ce qu'il en fait.
 - Les repos listés appartiennent à leurs auteurs et gardent leur licence.
 
-Créé par **Junior Gloire** · Instagram [@juniorgloireai](https://www.instagram.com/juniorgloireai/)
+Créé par **Junior Gloire**, fondateur de **Kivora** · Instagram [@juniorgloireai](https://www.instagram.com/juniorgloireai/)
