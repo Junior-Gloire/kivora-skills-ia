@@ -1,6 +1,13 @@
-# Skills IA
+# Skills IA · par Junior Gloire
 
-Les meilleurs outils IA pour automatiser ton travail et construire ta marque, **testés et expliqués en français**.
+**Kivora** · Automatisation IA, compta & marque perso · Claude Code et Codex
+
+> Je suis **Junior Gloire**, fondateur de **Kivora**. J'aide les entrepreneurs à automatiser leur travail en 7 jours, sans recruter.
+> Ici, je partage les outils que j'utilise vraiment, testés par moi et expliqués en français.
+
+📲 Instagram : [@juniorgloireai](https://www.instagram.com/juniorgloireai/) · 🎓 Formation 1-to-1 : écris-moi en DM
+
+---
 
 Ici tu trouves deux choses :
 
