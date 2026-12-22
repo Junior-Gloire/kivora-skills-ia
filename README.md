@@ -32,17 +32,17 @@ Tout tourne autour de **Claude Code** et **Codex**.
 ### Construire ta marque
 | Objectif | Outil | Guide | Testé le |
 |---|---|---|---|
-| *Bientôt* | | | |
+| | | | |
 
 ### Automatiser ta compta et ta finance
 | Objectif | Outil | Guide | Testé le |
 |---|---|---|---|
-| *Bientôt* | | | |
+| | | | |
 
 ### Nouveautés Claude Code et Codex
 | Nouveauté | Ce que ça change | Guide | Testé le |
 |---|---|---|---|
-| *Bientôt* | | | |
+| | | | |
 
 ---
 
