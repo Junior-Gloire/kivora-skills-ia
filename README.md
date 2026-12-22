@@ -37,7 +37,7 @@ Tout tourne autour de **Claude Code** et **Codex**.
 ### Automatiser ta compta et ta finance
 | Objectif | Outil | Guide | Testé le |
 |---|---|---|---|
-| | | | |
+| Saisir tes factures avec Claude Code <!-- FACTURE --> | Claude Code | [PDF](https://drive.google.com/file/d/1A5m3dI-dlMKi7VyUx9LHzkfBFwa85IJz/view) | Guide maison |
 
 ### Nouveautés Claude Code et Codex
 | Nouveauté | Ce que ça change | Guide | Testé le |
