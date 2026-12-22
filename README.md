@@ -32,7 +32,7 @@ Tout tourne autour de **Claude Code** et **Codex**.
 ### Construire ta marque
 | Objectif | Outil | Guide | Testé le |
 |---|---|---|---|
-| Monter tes vidéos avec Claude Code <!-- MONTAGE --> | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |  | 20 déc. 2026 |
+| Monter tes vidéos avec Claude Code <!-- MONTAGE --> | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [PDF](https://drive.google.com/file/d/1FQS-yN4p2FWzq5zpioQtQHxT2PHJ-aNs/view) | 20 déc. 2026 |
 
 ### Automatiser ta compta et ta finance
 | Objectif | Outil | Guide | Testé le |
