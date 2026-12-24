@@ -34,6 +34,7 @@ Tout tourne autour de **Claude Code** et **Codex**.
 |---|---|---|---|
 | Monter tes vidéos avec Claude Code <!-- MONTAGE --> | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [PDF](https://drive.google.com/file/d/1FQS-yN4p2FWzq5zpioQtQHxT2PHJ-aNs/view) | 20 déc. 2026 |
 | Créer ta fiche de style avec Claude Code <!-- STYLE --> | [Claude Code](https://claude.com/claude-code) | [PDF](https://drive.google.com/file/d/1uareQflF5b2eedV_yVzcNmE1O12_KItS/view) | 20 déc. 2026 |
+| Une publication par semaine, à partir des questions de tes clients <!-- VISIBLE --> | Claude Code | [PDF](https://drive.google.com/file/d/10-SY6LsDgP3w_adWryrSaU9qC6lSrC-6/view) | Guide maison |
 
 ### Automatiser ta compta et ta finance
 | Objectif | Outil | Guide | Testé le |
