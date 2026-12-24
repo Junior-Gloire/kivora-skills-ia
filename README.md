@@ -33,11 +33,13 @@ Tout tourne autour de **Claude Code** et **Codex**.
 | Objectif | Outil | Guide | Testé le |
 |---|---|---|---|
 | Monter tes vidéos avec Claude Code <!-- MONTAGE --> | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [PDF](https://drive.google.com/file/d/1FQS-yN4p2FWzq5zpioQtQHxT2PHJ-aNs/view) | 20 déc. 2026 |
+| Créer ta fiche de style avec Claude Code <!-- STYLE --> | [Claude Code](https://claude.com/claude-code) | [PDF](https://drive.google.com/file/d/1uareQflF5b2eedV_yVzcNmE1O12_KItS/view) | 20 déc. 2026 |
 
 ### Automatiser ta compta et ta finance
 | Objectif | Outil | Guide | Testé le |
 |---|---|---|---|
 | Saisir tes factures avec Claude Code <!-- FACTURE --> | Claude Code | [PDF](https://drive.google.com/file/d/1A5m3dI-dlMKi7VyUx9LHzkfBFwa85IJz/view) | Guide maison |
+| 3 tâches à confier à l'IA, une à garder <!-- AUGMENTE --> | Claude Code | [PDF](https://drive.google.com/file/d/1GIRh1R3ovPFTrR98am3AUeSf7cJcntP4/view) | Guide maison |
 
 ### Nouveautés Claude Code et Codex
 | Nouveauté | Ce que ça change | Guide | Testé le |
